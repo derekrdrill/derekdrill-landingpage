@@ -77,6 +77,7 @@ export const projects: readonly Project[] = [
         href: "https://www.npmjs.com/package/@vizstro/cli",
         label: "npm",
       },
+      { type: "docs", href: "https://vizstrodocs.vercel.app/docs" },
       { type: "source", href: "https://github.com/derekrdrill/vizstro" },
     ],
     caseStudy: {
@@ -93,6 +94,13 @@ export const projects: readonly Project[] = [
       outcomes: [
         "Published on npm as `@vizstro/cli` 0.3.0, with companion packages for core, capture, and the report UI. Still 0.x — beta until 1.0.",
         "Unit and Storybook-backed component tests cover classification, report entry building, and Diffany variants.",
+      ],
+      docs: [
+        {
+          title: "Vizstro docs",
+          href: "https://vizstrodocs.vercel.app/docs",
+          description: "Install, commands, GitHub Actions, and reading the Diffany report.",
+        },
       ],
     },
   },
