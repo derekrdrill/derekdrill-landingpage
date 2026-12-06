@@ -1,8 +1,9 @@
-import type { ProjectCaseStudyBlockKey } from "@/types/project";
+import type { ProjectWriteUpBlockKey } from "@/types/project";
 
-export const caseStudyCopy = {
+export const writeUpCopy = {
   backLabel: "All work",
-  nextLabel: "Next case study",
+  writeUpLabel: "Write-up",
+  nextLabel: "Next write-up",
   docsHeading: "Go deeper",
   facts: {
     year: "Timeline",
@@ -11,8 +12,8 @@ export const caseStudyCopy = {
   },
 } as const;
 
-export const caseStudyBlocks: readonly {
-  key: ProjectCaseStudyBlockKey;
+export const writeUpBlocks: readonly {
+  key: ProjectWriteUpBlockKey;
   heading: string;
 }[] = [
   { key: "problem", heading: "Problem" },

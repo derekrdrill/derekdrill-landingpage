@@ -13,10 +13,17 @@ const iconById: Record<SocialId, IconDefinition> = {
   email: faEnvelope,
 };
 
-export function SocialLinks() {
+type SocialLinksProps = {
+  className?: string;
+  omit?: readonly SocialId[];
+};
+
+export function SocialLinks({ className, omit = [] }: SocialLinksProps) {
+  const links = socialLinks.filter((social) => !omit.includes(social.id));
+
   return (
-    <ul className={socialLinksStyles.list}>
-      {socialLinks.map((social) => {
+    <ul className={className ?? socialLinksStyles.list}>
+      {links.map((social) => {
         const isExternal = social.id !== "email";
 
         return (

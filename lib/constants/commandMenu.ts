@@ -8,7 +8,7 @@ export const commandMenuCopy = {
   footerHint: "↑↓ to navigate · ↵ to select · esc to close",
   groups: {
     sections: "Sections",
-    caseStudies: "Case studies",
+    writeUps: "Write-ups",
     liveSites: "Live sites",
     docs: "Docs",
     actions: "Actions",

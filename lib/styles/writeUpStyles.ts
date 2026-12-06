@@ -1,4 +1,4 @@
-export const caseStudyStyles = {
+export const writeUpStyles = {
   main: "flex flex-1 flex-col",
   container: "mx-auto w-full max-w-3xl px-6 lg:px-8",
   back: "inline-flex items-center gap-2 rounded-sm text-sm text-muted transition-colors duration-300 hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
@@ -9,14 +9,14 @@ export const caseStudyStyles = {
   media: "pb-12",
 } as const;
 
-export const caseStudyFactsStyles = {
+export const writeUpFactsStyles = {
   list: "grid grid-cols-1 gap-4 border-y border-border py-4 text-sm sm:grid-cols-3",
   item: "flex flex-col gap-1",
   term: "text-xs text-muted-foreground",
   value: "text-foreground",
 } as const;
 
-export const caseStudyBodyStyles = {
+export const writeUpBodyStyles = {
   wrapper: "flex flex-col gap-10 pb-16",
   block: "flex flex-col gap-3",
   heading: "text-lg font-semibold text-foreground",
@@ -31,7 +31,7 @@ export const caseStudyBodyStyles = {
   docsDescription: "text-sm text-muted",
 } as const;
 
-export const caseStudyNextStyles = {
+export const writeUpNextStyles = {
   wrapper: "border-t border-border py-10",
   link: "group inline-flex flex-col gap-1 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background",
   label: "text-xs text-muted-foreground",

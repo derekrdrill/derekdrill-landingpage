@@ -36,7 +36,7 @@ export const projects: readonly Project[] = [
         label: "API source",
       },
     ],
-    caseStudy: {
+    writeUp: {
       problem:
         "NBA data is split across providers, rate-limited, and missing derived stats like team averages. I wanted a fast product on top of it, not a thin API wrapper.",
       approach:
@@ -80,7 +80,7 @@ export const projects: readonly Project[] = [
       { type: "docs", href: "https://vizstrodocs.vercel.app/docs" },
       { type: "source", href: "https://github.com/derekrdrill/vizstro" },
     ],
-    caseStudy: {
+    writeUp: {
       problem:
         "Hosted visual regression tools are powerful, but teams often want baselines in git, a local workflow, and a report they can open without sending screenshots to a third party. Playwright screenshot flows get you partway there, then leave you stitching together classification, review UI, and CI yourself. I wanted a kitchen you actually own.",
       approach:
@@ -88,7 +88,7 @@ export const projects: readonly Project[] = [
       decisions: [
         "Local-first: there is no Vizstro cloud. The same CLI runs on a laptop and in CI.",
         "Classify results as added, changed, removed, or errored so a missing baseline is a reviewable new story, not a red failure.",
-        "Document a GitHub Actions loop: viz sync, viz diff as a gate, upload the static Diffany report as a workflow artifact. Reviewers open the zip — there is no hosted preview or PR comment yet.",
+        "Document a GitHub Actions loop: `viz sync`, `viz diff` as a gate, upload the static Diffany report as a workflow artifact. Reviewers open the zip — there is no hosted preview or PR comment yet.",
         "Bistro mode is the default CLI voice, and it can be turned off. The metaphor stays in the terminal, not in the review UI.",
       ],
       outcomes: [
@@ -126,7 +126,7 @@ export const projects: readonly Project[] = [
       { type: "live", href: "https://find-cocktails.vercel.app/" },
       { type: "source", href: "https://github.com/derekrdrill/the-cocktail-app" },
     ],
-    caseStudy: {
+    writeUp: {
       problem:
         "Recipe sites bury the answer under ads and slow pages. I wanted one search box that gets you to a recipe fast.",
       approach:

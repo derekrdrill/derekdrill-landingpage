@@ -1,3 +1,6 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
+
 import { Section } from "@/components/section/Section";
 import { SocialLinks } from "@/components/social/SocialLinks";
 import { contactSection } from "@/lib/constants/contact";
@@ -12,9 +15,10 @@ export function Contact() {
       <div className={contactStyles.layout}>
         <div className={contactStyles.row}>
           <a href={`mailto:${siteConfig.email}`} className={contactStyles.email}>
+            <FontAwesomeIcon icon={faEnvelope} className={contactStyles.emailIcon} />
             {siteConfig.email}
           </a>
-          <SocialLinks />
+          <SocialLinks className={contactStyles.socials} omit={["email"]} />
         </div>
         <ContactScheduler />
       </div>

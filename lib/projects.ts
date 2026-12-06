@@ -15,22 +15,22 @@ export function getMoreProjects(): readonly Project[] {
   return getAllProjects().filter((project) => !project.featured);
 }
 
-export function getCaseStudyProjects(): readonly Project[] {
-  return getAllProjects().filter((project) => project.caseStudy);
+export function getWriteUpProjects(): readonly Project[] {
+  return getAllProjects().filter((project) => project.writeUp);
 }
 
 export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((project) => project.slug === slug);
 }
 
-export function getCaseStudyHref(project: Project): string | undefined {
-  return project.caseStudy ? `/work/${project.slug}` : undefined;
+export function getWriteUpHref(project: Project): string | undefined {
+  return project.writeUp ? `/work/${project.slug}` : undefined;
 }
 
-export function getNextCaseStudy(slug: string): Project | undefined {
-  const caseStudies = getCaseStudyProjects();
-  if (caseStudies.length < 2) return undefined;
+export function getNextWriteUp(slug: string): Project | undefined {
+  const writeUps = getWriteUpProjects();
+  if (writeUps.length < 2) return undefined;
 
-  const index = caseStudies.findIndex((project) => project.slug === slug);
-  return caseStudies[(index + 1) % caseStudies.length];
+  const index = writeUps.findIndex((project) => project.slug === slug);
+  return writeUps[(index + 1) % writeUps.length];
 }

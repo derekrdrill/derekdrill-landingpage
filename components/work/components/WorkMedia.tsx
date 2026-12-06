@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 import type { Project } from "@/types/project";
-import { getCaseStudyHref } from "@/lib/projects";
+import { getWriteUpHref } from "@/lib/projects";
 import { projectMediaStyles } from "@/lib/styles/projectStyles";
 
 import { WorkVideo } from "./WorkVideo";
@@ -21,7 +21,7 @@ export function WorkMedia({
   linked = true,
 }: WorkMediaProps) {
   const { media } = project;
-  const caseStudyHref = getCaseStudyHref(project);
+  const writeUpHref = getWriteUpHref(project);
   const liveHref = project.links.find((link) => link.type === "live")?.href;
 
   const content =
@@ -50,10 +50,10 @@ export function WorkMedia({
     return <div className={projectMediaStyles.frame}>{content}</div>;
   }
 
-  if (caseStudyHref) {
+  if (writeUpHref) {
     return (
       <Link
-        href={caseStudyHref}
+        href={writeUpHref}
         className={projectMediaStyles.frame}
         aria-hidden="true"
         tabIndex={-1}

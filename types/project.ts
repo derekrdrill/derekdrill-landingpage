@@ -30,7 +30,7 @@ export type ProjectDocLink = {
   readonly description: string;
 };
 
-export type ProjectCaseStudy = {
+export type ProjectWriteUp = {
   readonly problem: string;
   readonly approach: string;
   readonly decisions: readonly string[];
@@ -39,7 +39,7 @@ export type ProjectCaseStudy = {
   readonly docs?: readonly ProjectDocLink[];
 };
 
-export type ProjectCaseStudyBlockKey = Exclude<keyof ProjectCaseStudy, "docs">;
+export type ProjectWriteUpBlockKey = Exclude<keyof ProjectWriteUp, "docs">;
 
 export type Project = {
   readonly slug: string;
@@ -54,6 +54,6 @@ export type Project = {
   readonly media: ProjectMedia;
   readonly tags: readonly string[];
   readonly links: readonly ProjectLink[];
-  /** When present, a /work/[slug] case study page is generated. */
-  readonly caseStudy?: ProjectCaseStudy;
+  /** When present, a /work/[slug] write-up page is generated. */
+  readonly writeUp?: ProjectWriteUp;
 };

@@ -1,7 +1,7 @@
 export const heroStyles = {
   section: "relative w-full",
   container:
-    "mx-auto grid max-w-5xl grid-cols-1 items-center gap-12 px-6 pb-16 pt-14 lg:grid-cols-2 lg:gap-12 lg:px-8 lg:pb-20 lg:pt-20",
+    "mx-auto grid max-w-5xl grid-cols-1 items-center gap-12 px-6 pb-16 pt-14 md:grid-cols-2 md:gap-8 md:px-8 lg:gap-12 lg:pb-20 lg:pt-20",
 } as const;
 
 export const heroContentStyles = {
@@ -11,7 +11,7 @@ export const heroContentStyles = {
   availabilityDot: "h-2 w-2 rounded-full bg-emerald-600",
   greeting: "font-display text-base italic text-muted",
   heading:
-    "font-display text-4xl font-medium tracking-tight text-foreground sm:text-5xl",
+    "font-display text-4xl font-medium tracking-tight text-foreground lg:text-5xl",
   role: "text-lg font-medium text-foreground",
   description: "max-w-md text-pretty text-base leading-relaxed text-muted",
 } as const;

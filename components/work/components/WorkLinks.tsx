@@ -3,28 +3,29 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 import type { Project } from "@/types/project";
-import { getCaseStudyHref } from "@/lib/projects";
+import { writeUpCopy } from "@/lib/constants/writeUp";
+import { getWriteUpHref } from "@/lib/projects";
 import { projectLinksStyles } from "@/lib/styles/projectStyles";
 
 import { WorkLinkItem } from "./WorkLinkItem";
 
 type WorkLinksProps = {
   project: Project;
-  showCaseStudy?: boolean;
+  showWriteUp?: boolean;
 };
 
-export function WorkLinks({ project, showCaseStudy = true }: WorkLinksProps) {
-  const caseStudyHref = showCaseStudy ? getCaseStudyHref(project) : undefined;
+export function WorkLinks({ project, showWriteUp = true }: WorkLinksProps) {
+  const writeUpHref = showWriteUp ? getWriteUpHref(project) : undefined;
 
   return (
     <div className={projectLinksStyles.list}>
-      {caseStudyHref && (
+      {writeUpHref && (
         <Link
-          href={caseStudyHref}
+          href={writeUpHref}
           className={projectLinksStyles.primary}
-          aria-label={`${project.name} case study`}
+          aria-label={`${project.name} ${writeUpCopy.writeUpLabel.toLowerCase()}`}
         >
-          Case study
+          {writeUpCopy.writeUpLabel}
           <FontAwesomeIcon icon={faArrowRight} className={projectLinksStyles.icon} />
         </Link>
       )}

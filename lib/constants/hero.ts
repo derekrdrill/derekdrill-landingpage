@@ -3,7 +3,7 @@ import type { HeroAction } from "@/types/hero";
 import { siteConfig } from "./site";
 
 export const heroContent = {
-  availability: "Open to Senior & Staff frontend roles",
+  availability: "Open to work",
   greeting: "Welcome from the Queen City.",
   heading: "Hi, I'm Derek.",
   role: "Lead UI Engineer",

@@ -1,21 +1,21 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
-import { CaseStudyBody } from "@/components/case-study/CaseStudyBody";
-import { CaseStudyHeader } from "@/components/case-study/CaseStudyHeader";
-import { CaseStudyNext } from "@/components/case-study/CaseStudyNext";
+import { WriteUpBody } from "@/components/write-up/WriteUpBody";
+import { WriteUpHeader } from "@/components/write-up/WriteUpHeader";
+import { WriteUpNext } from "@/components/write-up/WriteUpNext";
 import { WorkMedia } from "@/components/work/components/WorkMedia";
 import {
-  getCaseStudyProjects,
-  getNextCaseStudy,
+  getNextWriteUp,
   getProjectBySlug,
+  getWriteUpProjects,
 } from "@/lib/projects";
-import { caseStudyStyles } from "@/lib/styles/caseStudyStyles";
+import { writeUpStyles } from "@/lib/styles/writeUpStyles";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return getCaseStudyProjects().map((project) => ({ slug: project.slug }));
+  return getWriteUpProjects().map((project) => ({ slug: project.slug }));
 }
 
 export async function generateMetadata(
@@ -23,9 +23,9 @@ export async function generateMetadata(
 ): Promise<Metadata> {
   const { slug } = await props.params;
   const project = getProjectBySlug(slug);
-  if (!project?.caseStudy) return {};
+  if (!project?.writeUp) return {};
 
-  const title = `${project.name} case study`;
+  const title = project.name;
   const images = [{ url: project.media.src, alt: project.media.alt }];
 
   return {
@@ -43,18 +43,18 @@ export async function generateMetadata(
   };
 }
 
-export default async function CaseStudyPage(props: PageProps<"/work/[slug]">) {
+export default async function WriteUpPage(props: PageProps<"/work/[slug]">) {
   const { slug } = await props.params;
   const project = getProjectBySlug(slug);
-  if (!project?.caseStudy) notFound();
+  if (!project?.writeUp) notFound();
 
-  const nextProject = getNextCaseStudy(project.slug);
+  const nextProject = getNextWriteUp(project.slug);
 
   return (
-    <main id="main" className={caseStudyStyles.main}>
-      <article className={caseStudyStyles.container}>
-        <CaseStudyHeader project={project} />
-        <div className={caseStudyStyles.media}>
+    <main id="main" className={writeUpStyles.main}>
+      <article className={writeUpStyles.container}>
+        <WriteUpHeader project={project} />
+        <div className={writeUpStyles.media}>
           <WorkMedia
             project={project}
             sizes="(min-width: 768px) 704px, 100vw"
@@ -62,8 +62,8 @@ export default async function CaseStudyPage(props: PageProps<"/work/[slug]">) {
             linked={false}
           />
         </div>
-        <CaseStudyBody caseStudy={project.caseStudy} />
-        {nextProject && <CaseStudyNext project={nextProject} />}
+        <WriteUpBody writeUp={project.writeUp} />
+        {nextProject && <WriteUpNext project={nextProject} />}
       </article>
     </main>
   );

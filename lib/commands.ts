@@ -1,7 +1,7 @@
 import { publicAssetExists } from "@/lib/assets";
 import { commandMenuCopy } from "@/lib/constants/commandMenu";
 import { siteConfig } from "@/lib/constants/site";
-import { getAllProjects, getCaseStudyHref } from "@/lib/projects";
+import { getAllProjects, getWriteUpHref } from "@/lib/projects";
 import { getVisibleSections } from "@/lib/sections";
 import type { CommandItem } from "@/types/command";
 
@@ -24,14 +24,14 @@ export function buildCommandItems(): readonly CommandItem[] {
     })),
   ];
 
-  const caseStudyItems: CommandItem[] = projects.flatMap((project) => {
-    const href = getCaseStudyHref(project);
+  const writeUpItems: CommandItem[] = projects.flatMap((project) => {
+    const href = getWriteUpHref(project);
     if (!href) return [];
     return [
       {
-        id: `case-study-${project.slug}`,
+        id: `write-up-${project.slug}`,
         label: project.name,
-        group: groups.caseStudies,
+        group: groups.writeUps,
         hint: project.title,
         keywords: project.tags,
         action: { type: "navigate", href },
@@ -113,5 +113,5 @@ export function buildCommandItems(): readonly CommandItem[] {
     },
   ];
 
-  return [...sectionItems, ...caseStudyItems, ...liveSiteItems, ...docsItems, ...actionItems];
+  return [...sectionItems, ...writeUpItems, ...liveSiteItems, ...docsItems, ...actionItems];
 }
