@@ -1,17 +1,23 @@
 import type { HeroAction } from "@/types/hero";
 
+import { siteConfig } from "./site";
+
 export const heroContent = {
-  eyebrow: "Available for new projects",
-  heading: {
-    lead: "Production-ready velocity,",
-    highlight: "engineering scale",
-    trail: ".",
-  },
+  availability: "Open to Senior & Staff frontend roles",
+  greeting: "Welcome from the Queen City.",
+  heading: "Hi, I'm Derek.",
+  role: "Lead UI Engineer",
   description:
-    "I'm a professional software engineer who builds fast, reliable, and easy-to-maintain web applications. I work directly with companies and product teams to bring complex ideas to life with clean code and zero friction.",
+    "9+ years building React, Next.js, and TypeScript apps. I focus on UI architecture, design systems, and performance.",
 } as const;
 
 export const heroActions: readonly HeroAction[] = [
-  { label: "Schedule a Call", href: "#contact", variant: "primary" },
-  { label: "View My Work", href: "#work", variant: "secondary" },
+  { label: "View my work", href: "#work", variant: "primary" },
+  {
+    label: siteConfig.resume.label,
+    href: siteConfig.resume.href,
+    variant: "secondary",
+    external: true,
+    requiresAsset: siteConfig.resume.href,
+  },
 ];

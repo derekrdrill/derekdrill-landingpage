@@ -1,13 +1,13 @@
-import { navigationItems } from "@/lib/constants/navigation";
+import { getNavItems } from "@/lib/navigation";
 import { headerNavStyles } from "@/lib/styles/headerStyles";
 
 import { HeaderNavLink } from "./HeaderNavLink";
 
 export function HeaderNav() {
   return (
-    <nav aria-label="Primary" className={headerNavStyles.shell}>
+    <nav aria-label="Primary">
       <ul className={headerNavStyles.list}>
-        {navigationItems.map((item) => (
+        {getNavItems().map((item) => (
           <li key={item.href}>
             <HeaderNavLink item={item} />
           </li>

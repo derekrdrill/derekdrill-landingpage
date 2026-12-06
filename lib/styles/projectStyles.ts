@@ -1,36 +1,40 @@
 export const workStyles = {
-  section: "relative w-full scroll-mt-24 border-t border-border/40 py-20 lg:py-28",
-  container: "mx-auto max-w-6xl px-6 lg:px-8",
-  grid: "mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-3",
+  featuredList: "flex flex-col gap-14",
+  moreWrapper: "mt-16 flex flex-col gap-6",
+  moreHeading: "text-lg font-semibold text-foreground",
+  moreGrid: "grid grid-cols-1 gap-8 sm:grid-cols-2",
 } as const;
 
-export const workHeaderStyles = {
-  wrapper: "flex max-w-2xl flex-col gap-4",
-  eyebrow:
-    "text-xs font-semibold uppercase tracking-[0.22em] text-muted-foreground",
-  title:
-    "text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl",
-  subtitle: "text-pretty text-base leading-relaxed text-muted sm:text-lg",
+export const projectMediaStyles = {
+  frame:
+    "ink-shadow group/media relative block overflow-hidden rounded-lg border border-border bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background",
+  media:
+    "h-auto w-full transition-transform duration-500 ease-out group-hover/media:scale-[1.02]",
 } as const;
 
-export const projectCardStyles = {
-  card: "group flex flex-col gap-6 rounded-2xl border border-border/60 bg-surface/40 p-7 transition-colors duration-300 hover:border-muted/30 hover:bg-surface-elevated/60 lg:p-8",
-  header: "flex flex-col gap-2",
-  name: "text-xs font-semibold uppercase tracking-[0.22em] text-accent/80",
-  title: "text-xl font-semibold tracking-tight text-foreground",
-  description: "text-sm leading-relaxed text-muted",
-  footer: "mt-auto flex flex-wrap items-center justify-between gap-4 pt-1",
+export const featuredCardStyles = {
+  card: "grid grid-cols-1 items-center gap-6 md:grid-cols-2 md:gap-10",
+  content: "flex flex-col gap-3",
+  name: "font-display text-2xl font-medium tracking-tight text-foreground",
+  summary: "text-pretty text-base leading-relaxed text-muted",
+} as const;
+
+export const compactCardStyles = {
+  card: "flex flex-col gap-4",
+  body: "flex flex-col gap-1.5",
+  name: "text-lg font-semibold text-foreground",
+  summary: "text-sm leading-relaxed text-muted",
 } as const;
 
 export const projectTagsStyles = {
-  list: "flex flex-wrap gap-2",
-  tag: "rounded-md border border-border/60 bg-surface-elevated/60 px-2.5 py-1 text-xs font-medium text-muted",
+  list: "flex flex-wrap gap-1.5",
+  tag: "rounded-full border border-border px-2.5 py-0.5 text-xs text-muted",
 } as const;
 
 export const projectLinksStyles = {
-  list: "flex flex-wrap items-center gap-5",
-  link: "group/link inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors duration-300 hover:text-accent",
-  placeholder:
-    "inline-flex items-center gap-2 text-sm font-medium text-muted-foreground/60",
-  icon: "text-xs",
+  list: "flex flex-wrap items-center gap-x-5 gap-y-2 pt-1",
+  primary:
+    "group/link inline-flex items-center gap-2 rounded-sm text-sm font-semibold text-accent underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+  link: "inline-flex items-center gap-2 rounded-sm text-sm font-medium text-muted underline-offset-4 transition-colors duration-300 hover:text-foreground hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+  icon: "text-xs transition-transform duration-300 group-hover/link:translate-x-0.5",
 } as const;

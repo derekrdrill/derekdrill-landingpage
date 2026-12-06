@@ -1,5 +1,5 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
+import { faArrowUpRightFromSquare, faBookOpen } from "@fortawesome/free-solid-svg-icons";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import type { IconDefinition } from "@fortawesome/fontawesome-svg-core";
 
@@ -8,33 +8,23 @@ import { projectLinksStyles } from "@/lib/styles/projectStyles";
 
 type WorkLinkItemProps = {
   link: ProjectLink;
+  projectName: string;
 };
-
-const PLACEHOLDER_HREF = "#";
 
 const iconByType: Record<ProjectLinkType, IconDefinition> = {
   live: faArrowUpRightFromSquare,
   source: faGithub,
+  docs: faBookOpen,
 };
 
 const labelByType: Record<ProjectLinkType, string> = {
-  live: "Live Site",
+  live: "Live site",
   source: "Source",
+  docs: "Docs",
 };
 
-export function WorkLinkItem({ link }: WorkLinkItemProps) {
-  const icon = iconByType[link.type];
-  const label = labelByType[link.type];
-  const isPlaceholder = link.href === PLACEHOLDER_HREF;
-
-  if (isPlaceholder) {
-    return (
-      <span className={projectLinksStyles.placeholder} aria-disabled="true">
-        <FontAwesomeIcon icon={icon} className={projectLinksStyles.icon} />
-        {label}
-      </span>
-    );
-  }
+export function WorkLinkItem({ link, projectName }: WorkLinkItemProps) {
+  const label = link.label ?? labelByType[link.type];
 
   return (
     <a
@@ -42,8 +32,9 @@ export function WorkLinkItem({ link }: WorkLinkItemProps) {
       target="_blank"
       rel="noopener noreferrer"
       className={projectLinksStyles.link}
+      aria-label={`${projectName}: ${label} (opens in a new tab)`}
     >
-      <FontAwesomeIcon icon={icon} className={projectLinksStyles.icon} />
+      <FontAwesomeIcon icon={iconByType[link.type]} />
       {label}
     </a>
   );

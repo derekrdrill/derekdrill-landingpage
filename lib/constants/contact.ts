@@ -1,9 +1,19 @@
-export const contactSection = {
-  eyebrow: "Contact",
-  title: "Get in Touch",
-  subtitle:
-    "Pick a time that works and tell me a little bit about what you're working on. We'll chat through your goals, look at the technical path forward, and see if it's a good fit.",
+import type { SectionCopy } from "@/types/section";
+
+export const contactSection: SectionCopy = {
+  title: "Contact",
+  subtitle: "Open to Senior, Staff, and Lead frontend roles. Email is the fastest way to reach me.",
+};
+
+export const contactCopy = {
+  scheduler: {
+    prompt: "Prefer a call?",
+    openLabel: "Pick a time",
+    closeLabel: "Hide calendar",
+  },
+} as const;
+
+export const schedulerConfig = {
   calLink: "derekdrillwebdev/30min",
-  schedulerHeight: "650px",
-  schedulerTheme: "dark",
+  height: "650px",
 } as const;

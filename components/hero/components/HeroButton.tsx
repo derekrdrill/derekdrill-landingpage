@@ -1,30 +1,25 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
-import type { IconDefinition } from "@fortawesome/fontawesome-svg-core";
+import { faArrowRight, faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
 
-import type { ButtonVariant } from "@/types/button";
+import type { HeroAction } from "@/types/hero";
 import { heroButtonStyles } from "@/lib/styles/heroStyles";
 
 type HeroButtonProps = {
-  label: string;
-  href: string;
-  variant: ButtonVariant;
+  action: HeroAction;
 };
 
-const iconByVariant: Partial<Record<ButtonVariant, IconDefinition>> = {
-  primary: faArrowRight,
-};
-
-export function HeroButton({ label, href, variant }: HeroButtonProps) {
-  const className = `${heroButtonStyles.base} ${heroButtonStyles.variant[variant]}`;
-  const icon = iconByVariant[variant];
+export function HeroButton({ action }: HeroButtonProps) {
+  const className = `${heroButtonStyles.base} ${heroButtonStyles.variant[action.variant]}`;
+  const icon = action.external ? faArrowUpRightFromSquare : faArrowRight;
 
   return (
-    <a href={href} className={className}>
-      {label}
-      {icon && (
-        <FontAwesomeIcon icon={icon} className={heroButtonStyles.icon} />
-      )}
+    <a
+      href={action.href}
+      className={className}
+      {...(action.external && { target: "_blank", rel: "noopener noreferrer" })}
+    >
+      {action.label}
+      <FontAwesomeIcon icon={icon} className={heroButtonStyles.icon} />
     </a>
   );
 }

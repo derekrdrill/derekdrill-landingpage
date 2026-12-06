@@ -1,14 +1,16 @@
+import { About } from "@/components/about/About";
 import { Contact } from "@/components/contact/Contact";
 import { Hero } from "@/components/hero/Hero";
-import { Services } from "@/components/services/Services";
+import { Experience } from "@/components/experience/Experience";
 import { Work } from "@/components/work/Work";
 
 export default function Home() {
   return (
-    <main className="flex flex-1 flex-col">
+    <main id="main" className="flex flex-1 flex-col">
       <Hero />
-      <Services />
       <Work />
+      <Experience />
+      <About />
       <Contact />
     </main>
   );

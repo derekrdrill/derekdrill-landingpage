@@ -1,19 +1,33 @@
+import { Section } from "@/components/section/Section";
+import { moreWorkHeading, workSection } from "@/lib/constants/projects";
+import { getFeaturedProjects, getMoreProjects } from "@/lib/projects";
 import { workStyles } from "@/lib/styles/projectStyles";
 
-import { WorkGrid } from "./components/WorkGrid";
-import { WorkHeader } from "./components/WorkHeader";
+import { WorkCompactCard } from "./components/WorkCompactCard";
+import { WorkFeaturedCard } from "./components/WorkFeaturedCard";
 
 export function Work() {
+  const featuredProjects = getFeaturedProjects();
+  const moreProjects = getMoreProjects();
+
   return (
-    <section
-      id="work"
-      className={workStyles.section}
-      aria-labelledby="work-heading"
-    >
-      <div className={workStyles.container}>
-        <WorkHeader />
-        <WorkGrid />
+    <Section id="work" copy={workSection}>
+      <div className={workStyles.featuredList}>
+        {featuredProjects.map((project) => (
+          <WorkFeaturedCard key={project.slug} project={project} />
+        ))}
       </div>
-    </section>
+
+      {moreProjects.length > 0 && (
+        <div className={workStyles.moreWrapper}>
+          <h3 className={workStyles.moreHeading}>{moreWorkHeading}</h3>
+          <div className={workStyles.moreGrid}>
+            {moreProjects.map((project) => (
+              <WorkCompactCard key={project.slug} project={project} />
+            ))}
+          </div>
+        </div>
+      )}
+    </Section>
   );
 }
