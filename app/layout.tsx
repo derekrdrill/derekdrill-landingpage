@@ -5,6 +5,7 @@ import { config } from "@fortawesome/fontawesome-svg-core";
 
 import { Footer } from "@/components/footer/Footer";
 import { Header } from "@/components/header/Header";
+import { SiteJsonLd } from "@/components/seo/SiteJsonLd";
 import { siteConfig } from "@/lib/constants/site";
 import { layoutStyles } from "@/lib/styles/layoutStyles";
 import { themeInitScript } from "@/lib/theme";
@@ -42,6 +43,7 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   authors: [{ name: siteConfig.name, url: siteConfig.url }],
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
@@ -74,6 +76,7 @@ export default function RootLayout({ children }: Readonly<RootLayoutProps>) {
     <html lang="en" className={htmlClassName} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <SiteJsonLd />
       </head>
       <body className={layoutStyles.body}>
         <a href="#main" className={layoutStyles.skipLink}>
