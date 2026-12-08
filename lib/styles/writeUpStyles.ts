@@ -10,7 +10,7 @@ export const writeUpStyles = {
 } as const;
 
 export const writeUpFactsStyles = {
-  list: "grid grid-cols-1 gap-4 border-y border-border py-4 text-sm sm:grid-cols-3",
+  list: "grid grid-cols-1 gap-4 border-y border-border py-4 text-sm sm:grid-cols-2",
   item: "flex flex-col gap-1",
   term: "text-xs text-muted-foreground",
   value: "text-foreground",

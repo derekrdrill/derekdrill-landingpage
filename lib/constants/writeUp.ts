@@ -6,7 +6,6 @@ export const writeUpCopy = {
   nextLabel: "Next write-up",
   docsHeading: "Go deeper",
   facts: {
-    year: "Timeline",
     role: "Role",
     stack: "Stack",
   },

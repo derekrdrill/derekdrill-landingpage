@@ -49,7 +49,6 @@ export type Project = {
   /** Featured projects get the large, alternating layout and appear in the hero. */
   readonly featured: boolean;
   readonly order: number;
-  readonly year: string;
   readonly role: string;
   readonly media: ProjectMedia;
   readonly tags: readonly string[];

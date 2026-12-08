@@ -17,7 +17,6 @@ export const projects: readonly Project[] = [
       "Box scores, schedules, and season trends for all 30 teams, backed by a Node API I built with caching and AI game recaps.",
     featured: true,
     order: 1,
-    year: "2025 to present",
     role: "Design, front end, API",
     media: {
       type: "image",
@@ -61,7 +60,6 @@ export const projects: readonly Project[] = [
       "A Storybook visual testing CLI with a bistro voice: Chef Vizcenzo, Sous Tess, and Diffany the Expo. Local-first, and the same sync → diff → report loop is what you run in GitHub Actions. Public 0.3 — the kitchen works; treat the CLI and CI workflow as beta until 1.0.",
     featured: true,
     order: 2,
-    year: "2025 to present",
     role: "Design, CLI, and report UI",
     media: {
       type: "image",
@@ -112,7 +110,6 @@ export const projects: readonly Project[] = [
       "Search 600+ cocktails by name, glass, or ingredient, or browse by spirit.",
     featured: true,
     order: 3,
-    year: "2025 to present",
     role: "Design & front end",
     media: {
       type: "image",
@@ -150,7 +147,6 @@ export const projects: readonly Project[] = [
       "Donut shop storefront with a menu, cart, rewards, and Square payments.",
     featured: false,
     order: 4,
-    year: "2023",
     role: "Design & front end",
     media: {
       type: "image",

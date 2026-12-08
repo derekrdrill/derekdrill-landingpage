@@ -8,7 +8,6 @@ type WriteUpFactsProps = {
 
 export function WriteUpFacts({ project }: WriteUpFactsProps) {
   const facts = [
-    { term: writeUpCopy.facts.year, value: project.year },
     { term: writeUpCopy.facts.role, value: project.role },
     { term: writeUpCopy.facts.stack, value: project.tags.join(", ") },
   ];

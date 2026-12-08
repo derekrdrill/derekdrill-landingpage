@@ -2,7 +2,6 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowUpRightFromSquare } from "@fortawesome/free-solid-svg-icons";
 
 import type { ExperienceRole } from "@/types/experience";
-import { experienceLabels } from "@/lib/constants/experience";
 import { experienceRoleStyles } from "@/lib/styles/experienceStyles";
 
 type ExperienceRoleEntryProps = {
@@ -15,7 +14,6 @@ export function ExperienceRoleEntry({ role }: ExperienceRoleEntryProps) {
   return (
     <article className={experienceRoleStyles.entry} aria-labelledby={headingId}>
       <div className={experienceRoleStyles.aside}>
-        <p className={experienceRoleStyles.period}>{role.period}</p>
         <h3 id={headingId} className={experienceRoleStyles.title}>
           {role.title}
         </h3>
@@ -29,10 +27,17 @@ export function ExperienceRoleEntry({ role }: ExperienceRoleEntryProps) {
           {role.highlights.map((highlight) => (
             <li key={highlight.title} className={experienceRoleStyles.highlight}>
               <div className={experienceRoleStyles.highlightHeader}>
-                <h4 className={experienceRoleStyles.highlightTitle}>{highlight.title}</h4>
-                {highlight.status && (
-                  <span className={experienceRoleStyles.highlightStatus}>
-                    {highlight.status}
+                <div className={experienceRoleStyles.highlightHeading}>
+                  <h4 className={experienceRoleStyles.highlightTitle}>{highlight.title}</h4>
+                  {highlight.status && (
+                    <span className={experienceRoleStyles.highlightStatus}>
+                      {highlight.status}
+                    </span>
+                  )}
+                </div>
+                {highlight.duration && (
+                  <span className={experienceRoleStyles.highlightDuration}>
+                    {highlight.duration}
                   </span>
                 )}
               </div>
@@ -55,17 +60,6 @@ export function ExperienceRoleEntry({ role }: ExperienceRoleEntryProps) {
             </li>
           ))}
         </ul>
-
-        {role.outcomes && role.outcomes.length > 0 && (
-          <dl className={experienceRoleStyles.outcomes} aria-label={experienceLabels.outcomes}>
-            {role.outcomes.map((outcome) => (
-              <div key={outcome.label} className={experienceRoleStyles.outcome}>
-                <dt className={experienceRoleStyles.outcomeLabel}>{outcome.label}</dt>
-                <dd className={experienceRoleStyles.outcomeMetric}>{outcome.metric}</dd>
-              </div>
-            ))}
-          </dl>
-        )}
       </div>
     </article>
   );

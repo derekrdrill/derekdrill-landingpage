@@ -13,10 +13,9 @@ export function EarlierRoles() {
       </h3>
       <ul className={earlierRolesStyles.list} aria-labelledby={headingId}>
         {earlierRoles.map((role) => (
-          <li key={`${role.company}-${role.period}`} className={earlierRolesStyles.item}>
+          <li key={`${role.company}-${role.title}`} className={earlierRolesStyles.item}>
             <span className={earlierRolesStyles.role}>{role.title}</span>
             <span className={earlierRolesStyles.company}>{role.company}</span>
-            <span className={earlierRolesStyles.period}>{role.period}</span>
           </li>
         ))}
       </ul>
