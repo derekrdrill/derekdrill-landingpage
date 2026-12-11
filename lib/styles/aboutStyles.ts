@@ -2,6 +2,9 @@ export const aboutStyles = {
   layout: "grid grid-cols-1 items-start gap-8 sm:grid-cols-[11rem_1fr] sm:gap-10",
   textColumn: "flex max-w-2xl flex-col gap-4",
   paragraph: "text-pretty text-base leading-relaxed text-muted",
+  lookingFor: "mt-8 flex max-w-2xl flex-col gap-3",
+  lookingForHeading: "text-sm font-medium text-foreground",
+  lookingForList: "flex list-disc flex-col gap-2 pl-5 text-pretty text-sm leading-relaxed text-muted",
 } as const;
 
 export const aboutPortraitStyles = {

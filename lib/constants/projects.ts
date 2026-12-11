@@ -3,7 +3,8 @@ import type { SectionCopy } from "@/types/section";
 
 export const workSection: SectionCopy = {
   title: "Work",
-  subtitle: "Personal projects I design, build, and maintain.",
+  subtitle:
+    "Products I built on the same stacks I use professionally: architecture, UX, and tooling.",
 };
 
 export const moreWorkHeading = "More projects";
@@ -57,7 +58,7 @@ export const projects: readonly Project[] = [
     name: "Vizstro",
     title: "Local-first visual regression for Storybook",
     summary:
-      "A Storybook visual testing CLI with a bistro voice: Chef Vizcenzo, Sous Tess, and Diffany the Expo. Local-first, and the same sync → diff → report loop is what you run in GitHub Actions. Public 0.3 — the kitchen works; treat the CLI and CI workflow as beta until 1.0.",
+      "A Storybook visual testing CLI with a bistro voice: Chef Vizcenzo, Sous Tess, and Diffany the Expo. Local-first, and the same sync → diff → report loop is what you run in GitHub Actions. Public 0.3. The kitchen works; treat the CLI and CI workflow as beta until 1.0.",
     featured: true,
     order: 2,
     role: "Design, CLI, and report UI",
@@ -86,18 +87,19 @@ export const projects: readonly Project[] = [
       decisions: [
         "Local-first: there is no Vizstro cloud. The same CLI runs on a laptop and in CI.",
         "Classify results as added, changed, removed, or errored so a missing baseline is a reviewable new story, not a red failure.",
-        "Document a GitHub Actions loop: `viz sync`, `viz diff` as a gate, upload the static Diffany report as a workflow artifact. Reviewers open the zip — there is no hosted preview or PR comment yet.",
+        "Document a GitHub Actions loop: `viz sync`, `viz diff` as a gate, upload the static Diffany report as a workflow artifact. Reviewers open the zip. There is no hosted preview or PR comment yet.",
         "Bistro mode is the default CLI voice, and it can be turned off. The metaphor stays in the terminal, not in the review UI.",
       ],
       outcomes: [
-        "Published on npm as `@vizstro/cli` 0.3.0, with companion packages for core, capture, and the report UI. Still 0.x — beta until 1.0.",
+        "Published on npm as `@vizstro/cli` 0.3.0, with companion packages for core, capture, and the report UI. Still 0.x, beta until 1.0.",
         "Unit and Storybook-backed component tests cover classification, report entry building, and Diffany variants.",
       ],
       docs: [
         {
           title: "Vizstro docs",
           href: "https://vizstrodocs.vercel.app/docs",
-          description: "Install, commands, GitHub Actions, and reading the Diffany report.",
+          description:
+            "Install, commands, GitHub Actions, and reading the Diffany report.",
         },
       ],
     },
@@ -121,7 +123,10 @@ export const projects: readonly Project[] = [
     tags: ["Next.js", "TypeScript", "React Query", "Radix UI", "Tailwind CSS"],
     links: [
       { type: "live", href: "https://find-cocktails.vercel.app/" },
-      { type: "source", href: "https://github.com/derekrdrill/the-cocktail-app" },
+      {
+        type: "source",
+        href: "https://github.com/derekrdrill/the-cocktail-app",
+      },
     ],
     writeUp: {
       problem:
@@ -158,7 +163,10 @@ export const projects: readonly Project[] = [
     tags: ["Next.js", "TypeScript", "Styled Components", "Square"],
     links: [
       { type: "live", href: "https://morning-dough.vercel.app/" },
-      { type: "source", href: "https://github.com/derekrdrill/donut-shop-frontend" },
+      {
+        type: "source",
+        href: "https://github.com/derekrdrill/donut-shop-frontend",
+      },
     ],
   },
 ];

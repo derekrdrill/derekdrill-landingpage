@@ -8,7 +8,8 @@ export const experienceConfig = {
 
 export const experienceSection: SectionCopy = {
   title: "Experience",
-  subtitle: "Most of this lives behind logins, so I've linked what's public.",
+  subtitle:
+    "Recent roles and what I've shipped. Some of it is behind auth; I've linked some recent public examples.",
 };
 
 export const experienceLabels = {
@@ -30,7 +31,10 @@ export const experienceRoles: readonly ExperienceRole[] = [
         duration: "6 weeks",
         description:
           "Partnered with marketing to consolidate 200+ WordPress landing pages into 75, then built a Next.js and Sanity page builder with a branded component library. I also led discovery and component design, so the new pages are faster, consistent, and give marketing the freedom to launch campaigns as needed.",
-        link: { href: "https://renuityhome.com/0/onetotrust", label: "One to Trust campaign" },
+        link: {
+          href: "https://renuityhome.com/0/onetotrust",
+          label: "One to Trust campaign",
+        },
       },
       {
         title: "Repeat-customer scheduling",
@@ -68,8 +72,12 @@ export const experienceRoles: readonly ExperienceRole[] = [
       },
       {
         title: "Novant Health Physician Finder",
-        description: "Primary UI developer for Novant Health's provider search and online scheduling.",
-        link: { href: "https://www.novanthealth.org/pf", label: "novanthealth.org/pf" },
+        description:
+          "Primary UI developer for Novant Health's provider search and online scheduling.",
+        link: {
+          href: "https://www.novanthealth.org/pf",
+          label: "novanthealth.org/pf",
+        },
       },
     ],
   },
