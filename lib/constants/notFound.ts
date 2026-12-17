@@ -1,5 +1,6 @@
 export const notFoundCopy = {
-  title: "This page fumbled the bag.",
-  description: "The link may be old, or I moved something. The good stuff is back home.",
+  title: "Page not found.",
+  description:
+    "That link may be outdated, or I moved things around. The homepage is the best place to start.",
   homeLabel: "Back home",
 } as const;
