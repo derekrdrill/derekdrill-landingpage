@@ -8,7 +8,7 @@ export const siteConfig = {
   role: "Lead UI Engineer",
   title: "Derek Drill | Lead UI Engineer",
   description:
-    "Lead UI Engineer in Charlotte. Workflow apps, design systems, and page builders for marketing and internal teams. React, Next.js, and TypeScript.",
+    "Lead UI Engineer in Charlotte. Product UI, design systems, and frontend architecture. React, Next.js, and TypeScript.",
   url: "https://www.derekdrill.com",
   location: "Charlotte, NC",
   email: "derekrdrill@gmail.com",

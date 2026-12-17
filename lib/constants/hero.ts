@@ -8,7 +8,7 @@ export const heroContent = {
   heading: "Hi, I'm Derek.",
   role: "Lead UI Engineer",
   description:
-    "I build frontend for marketing and internal teams: workflow apps, design systems, and page builders for campaigns and landing pages. I ship usable UI in weeks, not quarters. Nine-plus years in React, Next.js, and TypeScript, with full-stack work when the product needs it.",
+    "I lead UI engineering for web products: thoughtful interfaces, design systems, and the frontend architecture behind them. I ship polished, highly functional UI in weeks, not quarters. Nine-plus years in React, Next.js, and TypeScript, with full-stack work when the product needs it.",
 } as const;
 
 export const heroActions: readonly HeroAction[] = [
