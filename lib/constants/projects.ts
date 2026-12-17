@@ -3,8 +3,7 @@ import type { SectionCopy } from "@/types/section";
 
 export const workSection: SectionCopy = {
   title: "Work",
-  subtitle:
-    "Products I built on the same stacks I use professionally: architecture, UX, and tooling.",
+  subtitle: "Personal projects I've designed, built, and documented.",
 };
 
 export const moreWorkHeading = "More projects";

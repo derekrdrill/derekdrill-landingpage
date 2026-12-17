@@ -7,15 +7,7 @@ export const aboutSection: SectionCopy = {
 
 export const aboutParagraphs: readonly string[] = [
   "I'm a Lead UI Engineer in Charlotte, the Queen City. I've spent 9+ years building and leading frontend work, mostly in React, Next.js, and TypeScript, with some Vue, Nuxt, and Svelte along the way.",
-  "I do my best work when design and product are looped in early, aligned on the problem, then shipping UI that's tested and built to last.",
-];
-
-export const lookingForHeading = "Looking for";
-
-export const lookingForItems: readonly string[] = [
-  "Hands-on Lead UI or Senior IC with real ownership of frontend architecture and delivery.",
-  "Teams where design and engineering plan work together, not in handoffs.",
-  "Clear priorities and a steady cadence, with room to ship without thrash.",
+  "Day to day that means component libraries, CMS-driven pages, and workflow apps, usually alongside design and product partners, with testing and accessibility baked in from the start.",
 ];
 
 export const aboutPortraitCaption = "Hover for the unofficial headshot.";

@@ -2,8 +2,7 @@ import type { SectionCopy } from "@/types/section";
 
 export const contactSection: SectionCopy = {
   title: "Contact",
-  subtitle:
-    "Email me, connect on LinkedIn, or throw some time on my calendar :)",
+  subtitle: "Email, LinkedIn, or the calendar below if you want to connect.",
 };
 
 export const contactCopy = {
