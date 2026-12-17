@@ -10,8 +10,6 @@ export const aboutParagraphs: readonly string[] = [
   "Day to day that means component libraries, CMS-driven pages, and workflow apps, usually alongside design and product partners, with testing and accessibility baked in from the start.",
 ];
 
-export const aboutPortraitCaption = "Hover for the unofficial headshot.";
-
 export const stackHeading = "Stack";
 
 export const stackGroups: readonly StackGroup[] = [

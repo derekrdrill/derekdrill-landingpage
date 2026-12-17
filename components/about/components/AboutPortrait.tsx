@@ -1,12 +1,11 @@
 import Image from "next/image";
 
 import { publicAssetExists } from "@/lib/assets";
-import { aboutPortraitCaption } from "@/lib/constants/about";
 import { siteConfig } from "@/lib/constants/site";
 import { aboutPortraitStyles } from "@/lib/styles/aboutStyles";
 
 export function AboutPortrait() {
-  const { headshot, bitmoji, brand } = siteConfig;
+  const { headshot, brand } = siteConfig;
   const hasHeadshot = publicAssetExists(headshot.src);
 
   return (
@@ -25,17 +24,7 @@ export function AboutPortrait() {
             {brand.monogram}
           </span>
         )}
-        <Image
-          src={bitmoji.src}
-          alt=""
-          width={bitmoji.width}
-          height={bitmoji.height}
-          className={aboutPortraitStyles.bitmoji}
-        />
       </div>
-      <figcaption className={aboutPortraitStyles.caption}>
-        {aboutPortraitCaption}
-      </figcaption>
     </figure>
   );
 }

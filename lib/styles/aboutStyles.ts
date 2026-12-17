@@ -7,14 +7,10 @@ export const aboutStyles = {
 export const aboutPortraitStyles = {
   figure: "flex flex-col gap-2",
   frame:
-    "group relative aspect-square w-40 overflow-hidden rounded-lg border border-border bg-surface sm:w-44",
-  photo:
-    "h-full w-full object-cover transition-opacity duration-500 group-hover:opacity-0 group-active:opacity-0",
+    "relative aspect-square w-40 overflow-hidden rounded-lg border border-border bg-surface sm:w-44",
+  photo: "h-full w-full object-cover",
   monogram:
-    "flex h-full w-full items-center justify-center font-display text-5xl font-medium italic text-accent transition-opacity duration-500 group-hover:opacity-0 group-active:opacity-0",
-  bitmoji:
-    "absolute inset-0 h-full w-full object-contain p-3 opacity-0 transition-opacity duration-500 group-hover:opacity-100 group-active:opacity-100",
-  caption: "text-xs text-muted-foreground",
+    "flex h-full w-full items-center justify-center font-display text-5xl font-medium italic text-accent",
 } as const;
 
 export const stackStyles = {
